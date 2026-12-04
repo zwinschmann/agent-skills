@@ -18,7 +18,10 @@ Copy the skill folders you want into your agent's skills directory.
 git clone https://github.com/zwinschmann/agent-skills.git
 cp -R agent-skills/skills/* ~/.claude/skills/      # Claude Code
 cp -R agent-skills/skills/* ~/.hermes/skills/      # Hermes Agent
+cp -R agent-skills/skills/* ~/.codex/skills/       # Codex (or $CODEX_HOME/skills)
 ```
+
+Codex also reads skills from `.agents/skills/` inside a repository. Copy them there to share them with everyone who works in that repo.
 
 Then start a new session. In Claude Code, run a skill with `/kernighan-style "your text"` or let the agent pick it up from its description.
 
